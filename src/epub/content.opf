@@ -82,7 +82,7 @@
 		<dc:source>https://www.gutenberg.org/ebooks/768</dc:source>
 		<dc:source>https://archive.org/details/wutheringheights0000bron_x3t1</dc:source>
 		<meta property="schema:wordCount">116443</meta>
-		<meta property="schema:educationalLevel">70.33</meta>
+		<meta property="schema:educationalLevel">70.23</meta>
 		<link href="https://en.wikipedia.org/wiki/Wuthering_Heights" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
