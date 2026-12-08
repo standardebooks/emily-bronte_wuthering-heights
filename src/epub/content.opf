@@ -31,33 +31,33 @@
 		<dc:title id="title">Wuthering Heights</dc:title>
 		<meta property="file-as" refines="#title">Wuthering Heights</meta>
 		<dc:subject id="subject-1">Revenge--Fiction</dc:subject>
-		<dc:subject id="subject-2">Psychological fiction</dc:subject>
-		<dc:subject id="subject-3">Rejection (Psychology)--Fiction</dc:subject>
-		<dc:subject id="subject-4">Love stories</dc:subject>
-		<dc:subject id="subject-5">Domestic fiction</dc:subject>
-		<dc:subject id="subject-6">Yorkshire (England)--Fiction</dc:subject>
-		<dc:subject id="subject-7">Foundlings--Fiction</dc:subject>
-		<dc:subject id="subject-8">Rural families--Fiction</dc:subject>
-		<dc:subject id="subject-9">Heathcliff (Fictitious character : Brontë)--Fiction</dc:subject>
-		<dc:subject id="subject-10">Triangles (Interpersonal relations)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008110358</meta>
+		<dc:subject id="subject-2">Psychological fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85108438</meta>
+		<dc:subject id="subject-3">Rejection (Psychology)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008110390</meta>
+		<dc:subject id="subject-4">Love stories</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
+		<dc:subject id="subject-5">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh86004353</meta>
+		<dc:subject id="subject-6">Yorkshire (England)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008114027</meta>
+		<dc:subject id="subject-7">Foundlings--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008103470</meta>
+		<dc:subject id="subject-8">Rural families--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2008110350</meta>
+		<dc:subject id="subject-9">Heathcliff (Fictitious character : Brontë)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">Unknown</meta>
+		<dc:subject id="subject-10">Triangles (Interpersonal relations)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">sh2008112615</meta>
 		<meta property="schema:genre">Fiction</meta>
